@@ -96,7 +96,7 @@ const config: Config = {
         },
         {
           to: '/second-memory',
-          label: 'Second Memory',
+          label: 'Projects',
           position: 'left',
           exact: true,
         },
