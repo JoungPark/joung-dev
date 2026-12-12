@@ -43,6 +43,27 @@ const config: Config = {
     mermaid: true,
   },
 
+  plugins: [
+    [
+      './src/plugins/blog.ts',
+      {
+        routeBasePath: '/',
+        showReadingTime: true,
+        feedOptions: {
+          type: ['rss', 'atom'],
+          xslt: true,
+        },
+        blogSidebarCount: 'ALL',
+        blogSidebarTitle: 'All posts',
+        onInlineTags: 'warn',
+        onInlineAuthors: 'warn',
+        onUntruncatedBlogPosts: 'warn',
+        remarkPlugins: [remarkMath],
+        rehypePlugins: [rehypeKatex],
+      } satisfies Exclude<Preset.Options['blog'], false | undefined>,
+    ],
+  ],
+
   presets: [
     [
       'classic',
@@ -50,23 +71,7 @@ const config: Config = {
         docs: {
           sidebarPath: './sidebars.ts'
         },
-        blog: {
-          routeBasePath: '/', // Serves documentation from the root site
-          showReadingTime: true,
-          feedOptions: {
-            type: ['rss', 'atom'],
-            xslt: true,
-          },
-          blogSidebarCount: 'ALL', // Shows all posts in the sidebar
-          blogSidebarTitle: 'All posts', // Optional: changes sidebar heading
-          // Useful options to enforce blogging best practices
-          onInlineTags: 'warn',
-          onInlineAuthors: 'warn',
-          onUntruncatedBlogPosts: 'warn',
-          // math plugin for katex
-          remarkPlugins: [remarkMath],
-          rehypePlugins: [rehypeKatex],
-        },
+        blog: false,
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -83,6 +88,18 @@ const config: Config = {
     navbar: {
       title: 'Fullstack to Agentic',
       items: [
+        {
+          to: '/',
+          label: 'Blog',
+          position: 'left',
+          exact: true,
+        },
+        {
+          to: '/second-memory',
+          label: 'Second Memory',
+          position: 'left',
+          exact: true,
+        },
         {
           href: 'https://github.com/JoungPark',
           label: 'GitHub',
