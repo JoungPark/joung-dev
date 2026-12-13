@@ -2,7 +2,7 @@
 slug: from-event-modeling-to-a-kafka-saga
 title: "From Event Modeling to a Kafka Saga: Tournament Entry Case Study"
 authors: [joung]
-tags: [kafka, event-driven]
+tags: [kafka, event-driven, event-modeling, saga-pattern, cqrs]
 ---
 
 We Event-Modeled a **multi-team tournament product** to keep delivery **scalable**: domain squads own slices on one board, and later features can often **subscribe to events already on the timeline** instead of rewiring core flows.
