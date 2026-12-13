@@ -2,7 +2,7 @@
 slug: from-monorepo-to-turborepo-managing-multiple-projects
 title: "From Monorepo to Turborepo: Managing Multiple Projects"
 authors: [joung]
-tags: [second-memory]
+tags: [second-memory, monorepos, turborepo]
 ---
 
 The monorepo post ended with a practical question: **how do I manage builds, dependencies, task execution, and caching across all these projects?** Second-Memory needs shared API types between web, mobile, and backend, but not a tangle of manual `file:` paths and one-off root scripts. **Workspaces** define packages and link local dependencies from the root; as the graph grows, **task orchestration** decides what to run and in what order. I added **Turborepo** for task graphs, affected tasks, and caching without adopting a full Nx-style platform. Below: why monorepo and workspaces fit this product, two problems filters alone do not solve, and how Turborepo compares to workspaces-only and Nx.

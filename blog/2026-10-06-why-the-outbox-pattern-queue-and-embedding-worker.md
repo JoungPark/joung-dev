@@ -2,7 +2,7 @@
 slug: why-the-outbox-pattern-queue-and-embedding-worker
 title: Why the Outbox Pattern, Queue, and Embedding Worker?
 authors: [joung]
-tags: [second-memory]
+tags: [second-memory, event-driven, outbox-pattern, embeddings]
 ---
 
 The previous post covered why I chose pgvector for semantic search. The next question was **when should a memory be embedded?** At first it looks simple—create memory, generate embedding, save embedding—but that ties memory creation to the embedding provider. If the provider is slow or unavailable, saving a memory can fail or stall. I separated those concerns with the **outbox pattern**, a **queue**, and an **embedding worker** so the API stays fast and durable while vectors catch up asynchronously. Below: each component, eventual consistency, failure handling, and the full flow.

@@ -2,7 +2,7 @@
 slug: share-a-kafka-topic-only-when-order-matters
 title: Share a Kafka Topic Only When Order Matters
 authors: [joung]
-tags: [kafka]
+tags: [kafka, event-driven]
 ---
 
 We merged Kafka topics because the same services consumed the messages together. It felt simpler. Two incidents showed what we had really done: one shared topic means one shared queue, one failure domain, and one on-call problem—not a tidy folder in a repo.

@@ -2,7 +2,7 @@
 slug: putting-on-the-product-owner-hat
 title: Putting on the Product Owner Hat
 authors: [joung]
-tags: [second-memory]
+tags: [second-memory, product-design]
 ---
 
 I had the idea for Second-Memory, but it was still just an idea—too vague to start thinking about architecture or implementation. I wanted to develop it further before building, so I put on the **Product Owner hat** and followed the kind of process I had experienced in professional work.

@@ -2,7 +2,7 @@
 slug: email-bounce-process
 title: Turning SES bounces into a send-time block list
 authors: [joung]
-tags: [ses, email, event-driven]
+tags: [email, aws, event-driven, serverless, ses]
 ---
 
 Sending at scale does not stop when mail leaves Simple Email Service. **Permanent bounces** hurt reputation and waste work if those addresses stay in eligibility lists. The goal is to capture bounce feedback, keep a durable block list, and **refuse sends at the messaging API** before traffic reaches SMTP or SES again.

@@ -2,7 +2,7 @@
 slug: microservice-patterns
 title: "Microservice Patterns: Rules, Boundaries, and Commands"
 authors: [joung]
-tags: [microservice, kafka, event-driven]
+tags: [architecture, microservice, event-driven, kafka, domain-driven-design]
 ---
 
 We run a fleet of Nest services on ECS and PM2, with Kafka for domain integration and Firebase at the API gateway. That stack only works if we agree on a few defaults: who owns data, when to use events versus HTTP, how contracts are defined, and where auth stops. This post is our **engineering playbook** for those defaults—not a claim that every service already matches them. Some rules describe **where we want to be** (for example strict one-database-per-service everywhere); others we apply today with known gaps (consumer backoff patterns still being defined).

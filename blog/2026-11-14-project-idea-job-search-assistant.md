@@ -2,6 +2,7 @@
 slug: project-idea-job-search-assistant
 title: Building a Job Search Assistant
 authors: [joung]
+tags: [job-search, product-design, ai-applications, chrome-extensions]
 draft: true
 ---
 

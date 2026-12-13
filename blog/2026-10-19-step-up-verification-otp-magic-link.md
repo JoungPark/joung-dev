@@ -2,7 +2,7 @@
 slug: step-up-verification-otp-magic-link
 title: "Step-Up Verification: OTP, Magic Link"
 authors: [joung]
-tags: [security]
+tags: [security, firebase-authentication]
 ---
 
 We already use **Firebase Authentication** for primary login—ID tokens on the client, verified on the backend with the Admin SDK. That answers **who the user is**. It does not always prove they **still control the account** at the moment they confirm a payment, change payout details, or export sensitive data. **Step-up verification**—email **one-time passwords (OTP)** or magic links—closes that gap.

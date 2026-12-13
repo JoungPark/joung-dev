@@ -2,7 +2,7 @@
 slug: the-first-architecture-draft
 title: The First Architecture Draft
 authors: [joung]
-tags: [second-memory]
+tags: [second-memory, architecture, microservice, domain-driven-design]
 ---
 
 I had the product definition, user stories, and backlog—now it was time to design the system. I sketched a first architecture for Second-Memory—web and mobile through a BFF, Memory and Ask services, an LLM for recall—and the principles I wanted to carry through: a BFF so clients are not tied to internal layout, data ownership so databases stay inside the service that owns them, and DDD bounded contexts to separate the memory domain from AI interaction. Below is the diagram, then how each choice shows up in the design.

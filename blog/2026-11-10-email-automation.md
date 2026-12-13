@@ -2,7 +2,7 @@
 slug: email-automation
 title: Bulk email without burning reputation
 authors: [joung]
-tags: [kafka, ses, email, reputation]
+tags: [email, aws, kafka, ses, reputation]
 ---
 
 Large-scale reminder campaigns needed to reach a large eligible audience without a single-day blast that would spike SES throttling, bounces, and complaints. Reputation here was mostly an operations problem: control **how much mail leaves per day** and **how fast it hits SES**, then watch Virtual Deliverability Manager (VDM) while sending.

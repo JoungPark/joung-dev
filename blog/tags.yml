@@ -1,24 +1,164 @@
-second-memory:
-  label: Second Memory
-  permalink: /second-memory
-  description: Second Memory Project
+ai-applications:
+  label: AI Applications
+  permalink: /ai-applications
+  description: Designing products and workflows that use AI
+
+amq:
+  label: ActiveMQ
+  permalink: /amq
+  description: Queue-based messaging with Apache ActiveMQ and migration to Kafka
+
+appconfig:
+  label: AWS AppConfig
+  permalink: /appconfig
+  description: Managing and delivering runtime configuration with AWS AppConfig
+
+architecture:
+  label: Software Architecture
+  permalink: /architecture
+  description: System design decisions, service boundaries, and tradeoffs
+
+aws:
+  label: AWS
+  permalink: /aws
+  description: Building and operating services on Amazon Web Services
+
+aws-lambda-web:
+  label: AWS Lambda Web Functions
+  permalink: /aws-lambda-web
+  description: Deploying HTTP applications to AWS Lambda Web Functions
+
+cdk:
+  label: AWS CDK
+  permalink: /cdk
+  description: Defining and deploying AWS infrastructure with the AWS Cloud Development Kit
+
+chrome-extensions:
+  label: Chrome Extensions
+  permalink: /chrome-extensions
+  description: Designing Chrome extensions and browser workflows
+
+cqrs:
+  label: CQRS
+  permalink: /cqrs
+  description: Separating commands that change state from queries that read it
+
+domain-driven-design:
+  label: Domain-Driven Design
+  permalink: /domain-driven-design
+  description: Modeling business rules and defining bounded contexts
+
+email:
+  label: Email Deliverability
+  permalink: /email
+  description: Sending email at scale and handling bounces
+
+embeddings:
+  label: Embeddings
+  permalink: /embeddings
+  description: Representing text as vectors for similarity and retrieval
 
 event-driven:
-  label: Event Driven
+  label: Event-Driven Architecture
   permalink: /event-driven
-  description: Event Driven Architecture
+  description: Designing systems around events and asynchronous workflows
 
-observability:
-  label: Observability
-  permalink: /observability
-  description: Logging, tracing, metrics, and OpenTelemetry
+event-modeling:
+  label: Event Modeling
+  permalink: /event-modeling
+  description: Mapping business workflows from events, commands, and views
+
+feature-flags:
+  label: Feature Flags
+  permalink: /feature-flags
+  description: Controlling feature behavior through runtime configuration
+
+firebase-authentication:
+  label: Firebase Authentication
+  permalink: /firebase-authentication
+  description: Using Firebase for sign-in and evaluating it for step-up verification
+
+job-search:
+  label: Job Search Assistant
+  permalink: /job-search
+  description: The proposed Job Search Assistant Chrome extension
 
 kafka:
   label: Kafka
   permalink: /kafka
   description: Apache Kafka and event streaming
 
-job-search:
-  label: Job Search
-  permalink: /job-search
-  description: Job Search Assistant Chrome extension
+microservice:
+  label: Microservices
+  permalink: /microservice
+  description: Designing and operating services with independent responsibilities
+
+monorepos:
+  label: Monorepos
+  permalink: /monorepos
+  description: Managing multiple applications and packages in one repository
+
+observability:
+  label: Observability
+  permalink: /observability
+  description: Logging, tracing, metrics, and OpenTelemetry
+
+opentelemetry:
+  label: OpenTelemetry
+  permalink: /opentelemetry
+  description: Instrumenting services and propagating trace context with OpenTelemetry
+
+outbox-pattern:
+  label: Outbox Pattern
+  permalink: /outbox-pattern
+  description: Recording messages in the same transaction as application data changes
+
+pgvector:
+  label: pgvector
+  permalink: /pgvector
+  description: Storing and querying vector embeddings in PostgreSQL
+
+product-design:
+  label: Product Design
+  permalink: /product-design
+  description: Turning product ideas into workflows, requirements, and scope
+
+reputation:
+  label: Sender Reputation
+  permalink: /reputation
+  description: Protecting email sender reputation through volume and rate controls
+
+saga-pattern:
+  label: Saga Pattern
+  permalink: /saga-pattern
+  description: Coordinating distributed workflows and compensating for failed steps
+
+second-memory:
+  label: Second Memory
+  permalink: /second-memory
+  description: Design and engineering notes from the Second Memory project
+
+security:
+  label: Security
+  permalink: /security
+  description: Authentication, account protection, and verification decisions
+
+semantic-search:
+  label: Semantic Search
+  permalink: /semantic-search
+  description: Finding related content by meaning with embeddings and similarity search
+
+serverless:
+  label: Serverless
+  permalink: /serverless
+  description: Deploying and operating applications on managed function platforms
+
+ses:
+  label: Amazon SES
+  permalink: /ses
+  description: Sending email and processing delivery feedback with Amazon Simple Email Service
+
+turborepo:
+  label: Turborepo
+  permalink: /turborepo
+  description: Coordinating builds, dependencies, and caching in a monorepo

@@ -2,7 +2,7 @@
 slug: microservices-or-monolith
 title: Microservices or Monolith?
 authors: [joung]
-tags: [second-memory]
+tags: [second-memory, architecture, microservice]
 ---
 
 The initial architecture had three main backend responsibilities:

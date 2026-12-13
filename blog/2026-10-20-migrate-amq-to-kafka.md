@@ -2,7 +2,7 @@
 slug: migrate-amq-to-kafka
 title: Migrate AMQ to Kafka
 authors: [joung]
-tags: [kafka, amq, event-driven]
+tags: [kafka, event-driven, amq]
 ---
 
 As our system moved from a monolith towards microservices, services needed a way to communicate without depending on one another directly. We used ActiveMQ, managed through Amazon MQ, for that messaging. Later, we moved to Kafka on Amazon MSK.

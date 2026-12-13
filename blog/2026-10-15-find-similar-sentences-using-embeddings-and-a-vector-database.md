@@ -2,7 +2,7 @@
 slug: find-similar-sentences-using-embeddings-and-a-vector-database
 title: Find Similar Sentences Using Embeddings and a Vector Database
 authors: [joung]
-tags: [second-memory]
+tags: [second-memory, semantic-search, embeddings, pgvector]
 ---
 
 I'm building Second Memory—a personal memory app where users save entries and ask natural-language questions later. They often remember meaning, not the exact words they wrote. For example, they might have saved:

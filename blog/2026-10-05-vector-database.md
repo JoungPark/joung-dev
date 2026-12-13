@@ -2,7 +2,7 @@
 slug: vector-database
 title: Vector database
 authors: [joung]
-tags: [second-memory]
+tags: [second-memory, semantic-search, embeddings, pgvector]
 ---
 
 If a user later asks:

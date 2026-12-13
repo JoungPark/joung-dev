@@ -2,7 +2,7 @@
 slug: open-telemetry
 title: "OpenTelemetry in Production: When Auto-Instrumentation Stops (MSK, Outbox, Cron)"
 authors: [joung]
-tags: [observability, kafka]
+tags: [observability, kafka, opentelemetry, outbox-pattern]
 ---
 
 We already had **distributed logging**—enough to grep across services when something broke. What we did not have was a **single picture of a request** as it crossed HTTP, Kafka, Lambdas, and long-running Node workers on PM2. **Tracing** was the next pillar; we chose **[OpenTelemetry](https://opentelemetry.io/)** so instrumentation stays **vendor-neutral** while we export spans to **Elastic APM** today and can change backends later without rewriting apps.

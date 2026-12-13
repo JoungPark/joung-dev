@@ -2,7 +2,7 @@
 slug: monorepo-or-polyrepo
 title: Monorepo or Polyrepo?
 authors: [joung]
-tags: [second-memory]
+tags: [second-memory, monorepos]
 ---
 
 After choosing microservices, the next question was **how should I organise the codebase?** Second-Memory has several deployable apps and services—web, mobile, memory, ask, embedding worker—plus shared packages, all one product. I chose a **monorepo** because as a solo developer I valued easy shared API types, cross-project changes, and one local checkout more than repository-level isolation. Below: monorepo vs polyrepo on everyday tasks, when each fits, what deserves a shared package, CI/CD trade-offs, and the build-tooling question that followed.

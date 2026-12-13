@@ -2,7 +2,7 @@
 slug: ai-project-idea
 title: AI Project Idea
 authors: [joung]
-tags: [second-memory]
+tags: [second-memory, product-design, ai-applications]
 ---
 
 # I Wanted an AI That Would Just Listen

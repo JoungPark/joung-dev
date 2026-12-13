@@ -2,7 +2,7 @@
 slug: aws-lambda-web-with-cdk
 title: Moving NestJS Applications to AWS Lambda Web Functions with CDK
 authors: [joung]
-tags: [second-memory, aws-lambda-web, cdk]
+tags: [second-memory, aws, serverless, aws-lambda-web, cdk]
 ---
 
 I moved Second Memory’s NestJS APIs from a managed hosting platform to AWS Lambda Web Functions. I kept the existing HTTP servers and Firebase sign-in, and AWS provides HTTPS endpoints and scales each service down to zero when idle. The main constraint was that each server had ten seconds to start listening on a cold start. This post covers how I adapted startup, packaged the services for CDK, and authorized service-to-service calls with IAM.

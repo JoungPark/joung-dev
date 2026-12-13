@@ -2,7 +2,7 @@
 slug: why-i-chose-third-party-firebase-authentication
 title: Why I Chose Third-Party (Firebase) Authentication
 authors: [joung]
-tags: [second-memory]
+tags: [second-memory, security, firebase-authentication]
 ---
 
 Authentication is essential to Second-Memory, but it is not the core product—capture and recall are. Building login, sessions, and social OAuth in-house would add security and ongoing operations without advancing that goal, and another password is friction most users do not need. I chose **Firebase Authentication** with social sign-in preferred, an internal user table keyed by `firebaseUid`, and backend verification on every API call. Below: build vs buy, what in-house auth actually involves, the end-to-end flow, and why authorization still lives in my services.
