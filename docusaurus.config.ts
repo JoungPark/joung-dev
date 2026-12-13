@@ -8,7 +8,7 @@ import rehypeKatex from 'rehype-katex';
 
 const config: Config = {
   title: 'Fullstack to Agentic',
-  tagline: 'Fullstack Software Developer learning AI',
+  tagline: 'Engineering notes on backend systems, cloud infrastructure, and building AI applications.',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
@@ -47,7 +47,7 @@ const config: Config = {
     [
       './src/plugins/blog.ts',
       {
-        routeBasePath: '/',
+        routeBasePath: 'blog',
         showReadingTime: true,
         feedOptions: {
           type: ['rss', 'atom'],
@@ -90,9 +90,14 @@ const config: Config = {
       items: [
         {
           to: '/',
-          label: 'Blog',
+          label: 'Home',
           position: 'left',
           exact: true,
+        },
+        {
+          to: '/blog',
+          label: 'Blog',
+          position: 'left',
         },
         {
           to: '/second-memory',

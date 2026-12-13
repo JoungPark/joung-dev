@@ -1,14 +1,14 @@
-import {relative, sep} from 'node:path';
 import blogPlugin, {
   type BlogContent,
-  type BlogSidebar,
   type PluginOptions,
 } from '@docusaurus/plugin-content-blog';
 import type {LoadContext, Plugin} from '@docusaurus/types';
+import {createBlogHomeData} from './blogHomeData';
+import {createTagSidebarActions} from './tagSidebars';
 
 export {validateOptions} from '@docusaurus/plugin-content-blog';
 
-export default async function blogWithTagSidebars(
+export default async function siteBlogPlugin(
   context: LoadContext,
   options: PluginOptions,
 ): Promise<Plugin<BlogContent>> {
@@ -17,41 +17,13 @@ export default async function blogWithTagSidebars(
   return {
     ...blog,
     async contentLoaded({content, actions}) {
-      const sidebarModulesByRoute = new Map<string, string>();
-
-      for (const [index, tag] of Object.values(content.blogTags).entries()) {
-        const tagPostIds = new Set(tag.items);
-        const sidebar: BlogSidebar = {
-          title: `${tag.label} posts`,
-          items: content.blogPosts
-            .filter(({id}) => tagPostIds.has(id))
-            .map(({metadata}) => ({
-              title: metadata.frontMatter.sidebar_label ?? metadata.title,
-              permalink: metadata.permalink,
-              date: metadata.date,
-              // Docusaurus has already applied visibility rules to tag.items.
-              unlisted: false,
-            })),
-        };
-        const sidebarFile = await actions.createData(`tag-sidebar-${index}.json`, sidebar);
-        const sidebarPath = relative(context.generatedFilesDir, sidebarFile).split(sep).join('/');
-        for (const {metadata} of tag.pages) {
-          sidebarModulesByRoute.set(metadata.permalink, `@generated/${sidebarPath}`);
-        }
-      }
-
-      await blog.contentLoaded?.({
+      actions.setGlobalData(createBlogHomeData(content, context.i18n.currentLocale));
+      const actionsWithTagSidebars = await createTagSidebarActions(
         content,
-        actions: {
-          ...actions,
-          addRoute(route) {
-            const sidebar = sidebarModulesByRoute.get(route.path);
-            actions.addRoute(
-              sidebar ? {...route, modules: {...route.modules, sidebar}} : route,
-            );
-          },
-        },
-      });
+        actions,
+        context.generatedFilesDir,
+      );
+      await blog.contentLoaded?.({content, actions: actionsWithTagSidebars});
     },
   };
 }
