@@ -88,6 +88,11 @@ kafka:
   permalink: /kafka
   description: Apache Kafka and event streaming
 
+mcp:
+  label: MCP
+  permalink: /mcp
+  description: Connecting AI clients to tools and data with the Model Context Protocol
+
 microservice:
   label: Microservices
   permalink: /microservice
@@ -97,6 +102,11 @@ monorepos:
   label: Monorepos
   permalink: /monorepos
   description: Managing multiple applications and packages in one repository
+
+oauth:
+  label: OAuth
+  permalink: /oauth
+  description: Authorization flows, client registration, and token handling with OAuth
 
 observability:
   label: Observability
